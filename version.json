@@ -1,0 +1,7 @@
+{
+  "versionCode": 101,
+  "versionName": "0.1.1",
+  "apkUrl": "https://github.com/octopus9camille/Meandre-version/releases/download/v0.1.1/Meandre-v0.1.1.apk",
+  "sha256": "817d17a5054821f54e5fb44211fbb39ffb015aed9e61ab656c7b8f54c08b2989",
+  "notes": "Correctifs et nouveaux contenus.\n\n- Nouvelles propositions : anxiété, croyances, modes, besoins, relations, comportements.\n- Rubrique Thématiques et compléments de l'anxiété, du parcours d'urgence, des situations relationnelles et de la dépendance à la validation.\n- Proposition autour de l'autocritique, quand une entrée est reliée au repérage du mode « Parent punitif ».\n- Historique des relations sur la fiche d'un élément de la carte.\n- Sauvegarde automatique plus sûre : l'ancienne copie n'est remplacée qu'une fois la nouvelle vérifiée.\n- Verrouillage, export PDF et listes plus fiables ; plus de doublon après un double appui sur « Enregistrer »."
+}
