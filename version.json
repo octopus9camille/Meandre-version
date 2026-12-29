@@ -1,7 +1,7 @@
 {
-  "versionCode": 101,
-  "versionName": "0.1.1",
-  "apkUrl": "https://github.com/octopus9camille/Meandre-version/releases/download/v0.1.1/Meandre-v0.1.1.apk",
-  "sha256": "817d17a5054821f54e5fb44211fbb39ffb015aed9e61ab656c7b8f54c08b2989",
-  "notes": "Correctifs et nouveaux contenus.\n\n- Nouvelles propositions : anxiété, croyances, modes, besoins, relations, comportements.\n- Rubrique Thématiques et compléments de l'anxiété, du parcours d'urgence, des situations relationnelles et de la dépendance à la validation.\n- Proposition autour de l'autocritique, quand une entrée est reliée au repérage du mode « Parent punitif ».\n- Historique des relations sur la fiche d'un élément de la carte.\n- Sauvegarde automatique plus sûre : l'ancienne copie n'est remplacée qu'une fois la nouvelle vérifiée.\n- Verrouillage, export PDF et listes plus fiables ; plus de doublon après un double appui sur « Enregistrer »."
+  "versionCode": 102,
+  "versionName": "0.1.2",
+  "apkUrl": "https://github.com/octopus9camille/Meandre-version/releases/download/v0.1.2/Meandre-v0.1.2.apk",
+  "sha256": "ca9463f3395f2fd09d5c0a10cdddfab9905c5237fd652083d7059b08dd54aad3",
+  "notes": "Corrections de l'accueil, des valeurs, du plan de sécurité, de la carte et des croyances.\n\n- Accueil : plus de « Bonjour » ni de « Dernières activités ».\n- Valeurs : carte compacte, appui long pour déplacer, croix pour retirer, champ « Commentaire ». Le bouton « + » ouvre la liste des valeurs ; on peut créer ses propres valeurs et modifier la fiche d'une valeur.\n- Plan de sécurité : trois rubriques (signes précurseurs, situations à risque, stratégies personnelles). Le bouton « + » ajoute un élément ; la croix le supprime complètement, après confirmation.\n- Carte : une flèche indique le sens de chaque lien.\n- Croyances profondes : « Supprimer cette croyance » la retire de la liste ; « Croyances retirées » permet de les remettre une par une.\n- Paramètres : « Taille du texte » et « Réduire les animations » retirés ; les réglages d'Android restent appliqués."
 }
